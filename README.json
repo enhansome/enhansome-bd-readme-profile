@@ -15,7 +15,7 @@
             "id": 278335273,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-01T01:02:55Z",
+            "last_commit": "2026-12-01T00:44:08Z",
             "open_issues": 296,
             "owner": "anuraghazra",
             "repo": "github-readme-stats",
@@ -42,11 +42,11 @@
             "id": 6720403,
             "language": "JavaScript",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-29T01:03:06Z",
-            "open_issues": 1056,
+            "last_commit": "2026-12-01T15:59:10Z",
+            "open_issues": 1051,
             "owner": "simple-icons",
             "repo": "simple-icons",
-            "stars": 26303,
+            "stars": 26311,
             "topics": [
               "brand",
               "brand-assets",
@@ -84,10 +84,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2025-10-28T10:27:15Z",
-            "open_issues": 409,
+            "open_issues": 408,
             "owner": "rahuldkjain",
             "repo": "github-profile-readme-generator",
-            "stars": 24491,
+            "stars": 24492,
             "topics": [
               "gatsby",
               "generator",
@@ -116,7 +116,7 @@
             "open_issues": 35,
             "owner": "ryo-ma",
             "repo": "github-profile-trophy",
-            "stars": 6688,
+            "stars": 6690,
             "topics": [
               "deno",
               "github",
@@ -150,7 +150,7 @@
             "open_issues": 5,
             "owner": "Platane",
             "repo": "snk",
-            "stars": 6208,
+            "stars": 6209,
             "topics": [
               "gif",
               "github-actions",
@@ -179,7 +179,7 @@
             "open_issues": 77,
             "owner": "anmol098",
             "repo": "waka-readme-stats",
-            "stars": 4010,
+            "stars": 4011,
             "topics": [
               "awesome",
               "profile",
@@ -408,7 +408,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:22:21.662Z",
+    "last_updated": "2026-12-02T00:16:27.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A list of awesome Github Profile READMEs of developers 📝",
